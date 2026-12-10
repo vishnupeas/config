@@ -20,8 +20,9 @@ require("lazy").setup({
 		{ import = "elmiur.plugins" },
 		{ import = "elmiur.plugins.lsp" },
 	},
-	-- colorscheme that will be used when installing plugins.
-	install = { colorscheme = { "catppuccin" } },
+	install = { colorscheme = { "patagonia" } },
+	-- plugins with `dev = true` load from ~/Packages when the folder exists
+	dev = { path = "~/Packages", fallback = true },
 	checker = { enabled = true, notify = false },
 	change_detection = {
 		notify = false,

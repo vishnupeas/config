@@ -1,3 +1,7 @@
 # ignore all temp files
 **.swp
 **.backup
+
+# machine-specific settings and secrets (kept locally, not in git)
+.wakatime.cfg
+**/.claude/settings.json
