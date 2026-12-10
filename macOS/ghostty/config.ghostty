@@ -8,3 +8,7 @@ font-size = 13.5
 macos-icon = custom-style
 macos-icon-ghost-color = #F3EEFB
 macos-icon-screen-color = #9B7CF4,#C06BFF
+
+#### Shell Integration ####
+# ssh-env: send TERM=xterm-256color to remote hosts (writes nothing on the server)
+shell-integration-features = ssh-env

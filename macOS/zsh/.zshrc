@@ -116,7 +116,6 @@ source $ZSH/oh-my-zsh.sh
 alias vi=nvim
 alias vim=nvim
 alias n=nvim
-alias kssh="kitten ssh" # kitty/kitten ssh
 alias tmux="tmux -u" # tmux 
 alias sudonvim="sudo -E -s nvim"
 alias caapid="source ~/sitename.sh"
