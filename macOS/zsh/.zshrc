@@ -118,7 +118,6 @@ alias vim=nvim
 alias n=nvim
 alias kssh="kitten ssh" # kitty/kitten ssh
 alias tmux="tmux -u" # tmux 
-alias r="ranger" # ranger
 alias sudonvim="sudo -E -s nvim"
 alias caapid="source ~/sitename.sh"
 alias sudonvim="sudo -E -s nvim"
@@ -129,9 +128,6 @@ bindkey '^I ' autosuggest-accept
 # add homebrew to path
 export PATH="/opt/homebrew/bin:$PATH"
 export PATH="/opt/homebrew/sbin:$PATH"
-
-# variable RANGER_LOAD_DEFAULT_RC to FALSE to avoid loading it twice.
-export RANGER_LOAD_DEFAULT_RC=false
 
 # add blender to path
 export PATH="/usr/local/bin/blender:$PATH"
@@ -161,3 +157,15 @@ export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
 
 # For python uv package manager
 source "$HOME/.local/bin/env"
+
+# zoxide (smarter cd: z, zi)
+eval "$(zoxide init zsh)"
+
+# yazi: open with `y`, cd into the last folder on quit
+function y() {
+  local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
+  command yazi "$@" --cwd-file="$tmp"
+  IFS= read -r -d '' cwd < "$tmp"
+  [ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
+  command rm -f -- "$tmp"
+}

@@ -28,6 +28,10 @@
 
    Follow the [directory](./ghostty/readme.md) for install instructions.
 
+1. ## **Yazi**
+
+   Follow the [directory](./yazi/readme.md) for install instructions.
+
 1. ## **Zsh**
 
    Follow the [directory](./zsh/readme.md) for install instructions.
