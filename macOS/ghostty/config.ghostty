@@ -1,10 +1,10 @@
 #### Theme ####
-theme = patagonia
+theme = light:patagonia-dawn,dark:patagonia
 
 #### Font ####
 font-size = 13.5
 
-#### Background ####
-background-image = ~/packages/config/macOS/ghostty/ori-background.jpg
-background-image-fit = cover
-background-image-opacity = 0.2
+#### App Icon ####
+macos-icon = custom-style
+macos-icon-ghost-color = #F3EEFB
+macos-icon-screen-color = #9B7CF4,#C06BFF
