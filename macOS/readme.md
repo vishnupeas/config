@@ -24,12 +24,6 @@
    brew doctor # To check if brew is installed correctly
    ```
 
-1. ## **Wezterm**
-
-   ```sh
-   brew install --cask wezterm
-   ```
-
 1. ## **Ghostty**
 
    Follow the [directory](./ghostty/readme.md) for install instructions.
