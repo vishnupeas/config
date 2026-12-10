@@ -1,0 +1,28 @@
+## name: Patagonia
+## author: elmiur
+## license: MIT
+
+background = #2F1552
+foreground = #E5DFF1
+cursor-color = #FAD0BF
+cursor-text = #2F1552
+selection-background = #62349A
+selection-foreground = #E5DFF1
+
+palette = 0=#4B3A7A
+palette = 1=#F7878F
+palette = 2=#AB98F5
+palette = 3=#F3B688
+palette = 4=#6C78E2
+palette = 5=#FF8AF6
+palette = 6=#78DDF7
+palette = 7=#C9BFE0
+palette = 8=#8C7BB5
+palette = 9=#FDA38C
+palette = 10=#B6A4F7
+palette = 11=#FDD194
+palette = 12=#7CBBFD
+palette = 13=#F498CE
+palette = 14=#87E6FD
+palette = 15=#F3EEFB
+palette = 242=#FDD194

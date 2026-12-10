@@ -1,0 +1,23 @@
+# Ghostty
+
+## Install
+
+```sh
+brew install --cask ghostty
+```
+
+## Configure Ghostty
+
+```sh
+ln -sf ~/packages/config/macOS/ghostty/config.ghostty ~/Library/Application\ Support/com.mitchellh.ghostty/config.ghostty
+mkdir -p ~/.config/ghostty/themes &&
+ln -sf ~/packages/config/macOS/ghostty/themes/patagonia ~/.config/ghostty/themes/patagonia
+```
+
+To edit the config, press `Cmd + ,` inside the Ghostty terminal.
+
+To see all config options, run this inside the Ghostty terminal
+
+```sh
+ghostty +show-config --default --docs
+```

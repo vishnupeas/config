@@ -30,13 +30,17 @@
    brew install --cask wezterm
    ```
 
+1. ## **Ghostty**
+
+   Follow the [directory](./ghostty/readme.md) for install instructions.
+
 1. ## **Zsh**
 
-   Follow the directory for install instructions.
+   Follow the [directory](./zsh/readme.md) for install instructions.
 
 1. ## **Neovim**
 
-   Follow the directory for install instructions.
+   Follow the [directory](./nvim/readme.md) for install instructions.
 
    #### Configure Neovim
 
@@ -64,7 +68,7 @@
 
 1. ## **mailpit**
 
-   Follow the directory for install instructions.
+   Follow the [directory](./mailpit/readme.md) for install instructions.
 
 1. ## **wakatime**
 
