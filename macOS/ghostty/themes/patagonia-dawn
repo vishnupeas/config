@@ -1,0 +1,32 @@
+## name: Patagonia Dawn
+## author: elmiur
+## license: MIT
+
+background = #F5F0FC
+foreground = #2F1552
+cursor-color = #6A4FD0
+cursor-text = #F5F0FC
+selection-background = #D2C0F2
+selection-foreground = #2F1552
+
+palette = 0=#2F1552
+palette = 1=#C23A6E
+palette = 2=#6A4FD0
+palette = 3=#A8573F
+palette = 4=#3F5BC8
+palette = 5=#B02FA3
+palette = 6=#3A6CC0
+palette = 7=#6E6390
+palette = 8=#8A7CB0
+palette = 9=#D2528A
+palette = 10=#7A5FDA
+palette = 11=#B4634E
+palette = 12=#7A4CD9
+palette = 13=#C23FB4
+palette = 14=#4A7ED0
+palette = 15=#4B3A7A
+palette = 242=#984F3A
+
+background-image = ~/packages/config/macOS/ghostty/ori-background-dawn.jpg
+background-image-fit = cover
+background-image-opacity = 0.2

@@ -26,3 +26,7 @@ palette = 13=#F498CE
 palette = 14=#87E6FD
 palette = 15=#F3EEFB
 palette = 242=#FDD194
+
+background-image = ~/packages/config/macOS/ghostty/ori-background.jpg
+background-image-fit = cover
+background-image-opacity = 0.2
