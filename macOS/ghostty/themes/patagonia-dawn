@@ -27,6 +27,6 @@ palette = 14=#4A7ED0
 palette = 15=#4B3A7A
 palette = 242=#984F3A
 
-background-image = ~/packages/config/macOS/ghostty/ori-background-dawn.jpg
+background-image = ~/Packages/patagonia.nvim/extras/dawn.jpg
 background-image-fit = cover
 background-image-opacity = 0.2

@@ -1,5 +1,5 @@
 #### Theme ####
-theme = light:patagonia-dawn,dark:patagonia
+theme = light:patagonia-dawn,dark:patagonia-dusk
 
 #### Font ####
 font-size = 13.5
