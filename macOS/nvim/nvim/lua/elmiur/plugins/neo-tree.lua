@@ -22,6 +22,13 @@ return {
 			end,
 			desc = "Explorer Full",
 		},
+		{
+			"<leader>eg",
+			function()
+				require("neo-tree.command").execute({ source = "git_status", toggle = true, position = "right" })
+			end,
+			desc = "Explorer Git changes",
+		},
 	},
 	opts = {
 		close_if_last_window = true, -- Close Neo-tree if it is the last window left in the tab
