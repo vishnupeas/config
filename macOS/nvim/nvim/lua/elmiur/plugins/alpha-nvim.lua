@@ -137,12 +137,15 @@ return {
 		local function recent_files()
 			local has_icons, devicons = pcall(require, "nvim-web-devicons")
 			local items, seen = {}, {}
+			-- only this project's files, unless nvim was opened from ~
+			local cwd = vim.fn.getcwd()
+			local scope = cwd ~= vim.fn.expand("~") and cwd .. "/" or nil
 			for _, file in ipairs(vim.v.oldfiles) do
 				if #items >= RECENT then
 					break
 				end
 				local path = vim.fn.fnamemodify(file, ":p")
-				if not seen[path] and vim.fn.filereadable(path) == 1 and not path:find("/%.git/") then
+				if not seen[path] and (not scope or vim.startswith(path, scope)) and vim.fn.filereadable(path) == 1 and not path:find("/%.git/") then
 					seen[path] = true
 					local icon, icon_hl = "\u{f15b}", nil
 					if has_icons then

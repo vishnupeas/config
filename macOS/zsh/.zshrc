@@ -167,3 +167,21 @@ function y() {
   [ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
   command rm -f -- "$tmp"
 }
+
+# ai: split Ghostty, nvim on the left, claude on the right in this folder (optional arg: px to widen left)
+function ai() {
+	local sessions=(~/.claude/projects/${PWD//[^[:alnum:]]/-}/*.jsonl(N))
+	local cmd="claude"
+	(( ${#sessions} )) && cmd="claude --continue"
+	osascript - "$PWD" "${1:-350}" "$cmd" <<'APPLESCRIPT' >/dev/null
+on run argv
+	tell application "Ghostty"
+		set t to focused terminal of selected tab of front window
+		split t direction right with configuration {initial working directory:item 1 of argv, initial input:(item 3 of argv) & linefeed}
+		focus t
+		perform action ("resize_split:right," & item 2 of argv) on t
+	end tell
+end run
+APPLESCRIPT
+	nvim
+}

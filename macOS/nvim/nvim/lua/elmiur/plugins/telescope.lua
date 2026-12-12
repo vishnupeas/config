@@ -26,7 +26,9 @@ return {
 		-- adds fzf to telescope search
 		require("telescope").load_extension("fzf")
 
-		vim.keymap.set("n", "<leader>fr", builtin.oldfiles, { desc = "Find recently opened" })
+		vim.keymap.set("n", "<leader>fr", function()
+			builtin.oldfiles({ only_cwd = vim.fn.getcwd() ~= vim.fn.expand("~") })
+		end, { desc = "Find recently opened in cwd" })
 		vim.keymap.set("n", "<leader>ff", builtin.find_files, { desc = "Find files in cwd" })
 		vim.keymap.set("n", "<leader>fgf", builtin.git_files, { desc = "Git find files" })
 		vim.keymap.set("n", "<leader>fs", builtin.live_grep, { desc = "Find string in cwd" })
