@@ -34,12 +34,12 @@ return {
 		-- Actions
 		map("n", "<leader>ghp", gitsigns.preview_hunk, { desc = "Git Preview hunk" })
 
-		map("n", "<leader>ghs", gitsigns.stage_hunk, { desc = "Git stage hunk" })
+		map("n", "<leader>ghs", gitsigns.stage_hunk, { desc = "Git stage/unstage hunk" })
 		map("n", "<leader>ghu", gitsigns.undo_stage_hunk, { desc = "Git undo stage hunk" })
 		map("n", "<leader>ghr", gitsigns.reset_hunk, { desc = "Git reset hunk" })
 		map("v", "<leader>ghs", function()
 			gitsigns.stage_hunk({ vim.fn.line("."), vim.fn.line("v") })
-		end, { desc = "Git stage hunk" })
+		end, { desc = "Git stage/unstage hunk" })
 		map("v", "<leader>ghr", function()
 			gitsigns.reset_hunk({ vim.fn.line("."), vim.fn.line("v") })
 		end, { desc = "Git reset hunk" })
