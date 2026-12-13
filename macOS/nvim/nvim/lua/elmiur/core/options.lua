@@ -14,7 +14,8 @@ vim.opt.listchars = { tab = ">-", trail = "·" }
 vim.opt.smartindent = true
 
 -- line wrapping
-vim.opt.wrap = false
+vim.opt.wrap = true
+vim.opt.diffopt:append("followwrap") -- keep wrap in diff windows
 
 -- cursor line
 vim.opt.cursorline = true
