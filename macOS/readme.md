@@ -43,8 +43,15 @@
    #### Configure Neovim
 
    ```sh
-   mkdir -p ~/.config/nvim &&
-   ln -sf ~/packages/config/macOS/nvim/init.vim ~/.config/nvim/init.vim
+   ln -sfn ~/packages/config/macOS/nvim/nvim ~/.config/nvim
+   ```
+
+1. ## **Prettier**
+
+   Global defaults, used when a project has no prettier config of its own.
+
+   ```sh
+   ln -sf ~/packages/config/macOS/dotfiles/.prettierrc ~/.prettierrc
    ```
 
 1. ## **fnm**
@@ -74,8 +81,4 @@
    ln -sf ~/packages/config/macOS/dotfiles/.wakatime.cfg ~/.wakatime.cfg
    ```
 
-   Go to wakatime [webiste](https://wakatime.com/) -> settings and get the `secret api key` and replace that inside the file. Current key is old.
-
-   ```sh
-   vim ~/packages/config/macOS/dotfiles/.wakatime.cfg
-   ```
+   Get the `secret api key` from wakatime [website](https://wakatime.com/) -> settings and add it to `macOS/dotfiles/.wakatime.cfg`.
