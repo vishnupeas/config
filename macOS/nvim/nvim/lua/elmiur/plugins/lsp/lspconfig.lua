@@ -107,6 +107,18 @@ return {
 		})
 		vim.lsp.enable({ "clangd" })
 
+		-- configure rust server (binary comes from rustup, not mason)
+		vim.lsp.config("rust_analyzer", {
+			capabilities = capabilities,
+			on_attach = on_attach,
+			settings = {
+				["rust-analyzer"] = {
+					check = { command = "clippy" },
+				},
+			},
+		})
+		vim.lsp.enable({ "rust_analyzer" })
+
 		-- configure html server
 		vim.lsp.config("html", {
 			capabilities = capabilities,

@@ -18,6 +18,7 @@ return {
 				markdown = { "prettier" },
 				graphql = { "prettier" },
 				lua = { "stylua" },
+				rust = { "rustfmt" },
 				tex = { "latexindent" },
 			},
 			format_on_save = {
