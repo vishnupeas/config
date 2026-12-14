@@ -2,13 +2,11 @@ return {
 	"mason-org/mason.nvim",
 	dependencies = {
 		"mason-org/mason-lspconfig.nvim",
+		"WhoIsSethDaniel/mason-tool-installer.nvim",
 	},
 	config = function()
 		-- import mason
 		local mason = require("mason")
-
-		-- import mason-lspconfig
-		local mason_lspconfig = require("mason-lspconfig")
 
 		-- enable mason and configure icons
 		mason.setup({
@@ -21,7 +19,7 @@ return {
 			},
 		})
 
-		mason_lspconfig.setup({
+		require("mason-lspconfig").setup({
 			-- list of servers for mason to install
 			ensure_installed = {
 				"ts_ls",
@@ -34,6 +32,13 @@ return {
 				"clangd",
 				"ltex",
 				"texlab",
+			},
+		})
+
+		-- non-LSP tools (formatters, linters); uses Mason package names
+		require("mason-tool-installer").setup({
+			ensure_installed = {
+				"prettier",
 			},
 		})
 	end,
