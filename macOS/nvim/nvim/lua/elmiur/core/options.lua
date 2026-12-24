@@ -27,6 +27,15 @@ vim.opt.backspace = "indent,eol,start"
 vim.opt.splitright = true
 vim.opt.splitbelow = true
 
+-- re-equalize splits in all tabs when the terminal resizes
+vim.api.nvim_create_autocmd("VimResized", {
+	callback = function()
+		local tab = vim.api.nvim_get_current_tabpage()
+		vim.cmd("tabdo wincmd =")
+		vim.api.nvim_set_current_tabpage(tab)
+	end,
+})
+
 -- history settings
 vim.opt.swapfile = false
 vim.opt.backup = false
